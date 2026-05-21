@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Challenge</title>
+
+    <h1>
+        <center>User Registeration Form</center>
+    </h1>
+
+<body>
+    <form>
+        <label for="fn">
+            First Name: <input id="fn" type="text" name="first name" size="14" placeholder="enter your name"></label>
+        <label for="ln">
+            Last Name: <input id="ln" type="text" name="last name" maxlength="14"></label><br><br>
+        <label for="pd">
+            Password :<input id="pd" type="text" size="15" maxlength="17" required></label><br><br>
+        <fieldset>
+            <legend>Contact Details</legend>
+            Phone number : <input type="number" name="contact" maxlength="11" placeholder="+92">
+            Telephone : <input type="number" name="Telephone" maxlength="11" placeholder="021"> <br><br>
+        </fieldset>
+
+
+        <label for="ed">
+            Education:<input id="ed" type="text" size="15" maxlength="20" required></label><br><br>
+        <label for="sk">
+            Skills: <input id="sk" type="text" size="15" maxlength="20"></label><br><br>
+        Bio: <textarea cols="6" rows="6"></textarea><br><br>
+        <label for="male">
+            Gender: <input id="male" type="radio" name="gender" value="male" checked>Male</label>
+        <label for="female">
+            <input id="female" type="radio" name="gender" value="female" checked>Female</label><br><br>
+        Interests: <input type="checkbox" name="interests" value="music">Music
+        <input type="checkbox" name="interests" value="sports">Sports
+        <input type="checkbox" name="interests" value="reading">Reading <br> <br>
+        Enter your comments:<textarea cols="20" rows="10" placeholder="Enter your reviews"></textarea><br><br>
+        Select Your Country:
+        <select name="Country">
+            <option value="">--please choose an option--</option>
+            <option value="United States">United States</option>
+            <option value="Canada">United Canada</option>
+            <option value="Australia">Australia</option>
+            <option value="others">Others</option>
+        </select><br> <br>
+        What is your favourite color:<input type="color" name="color"> <br><br>
+        Upload your Profile picture:<input type="file" name="user-picture"><br><br>
+        Enter your date of birth:<input type="date" name="date"><br> <br>
+        Please enter your email: <input type="email" name="email"><br><br>
+        Enter your Linkedin URL: <input type="url" name="url"><br> <br><br>
+        <input type="search" name="search" placeholder="search"><br><br><br><br><br><br>
+        <style>
+            input[type="submit"] {
+                background-color: #4CAF50;
+                color: white;
+                padding: 12px 25px;
+                border: none;
+                border-radius: 8px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+
+            input[type="submit"]:hover {
+                background-color: #45a049;
+            }
+        </style>
+        <input type="submit" name="submit" value="submit">
+    </form>
+    </head>
+
+</body>
+
+</html>
